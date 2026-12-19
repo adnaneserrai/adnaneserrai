@@ -55,7 +55,7 @@ Portfolio: **[adnaneserrai.github.io](https://adnaneserrai.github.io/)**, a 3D c
 **[Polytechnique Montréal internship](https://github.com/adnaneserrai/codesignai-internship)**: write-up of my security internship at a startup affiliated with Polytechnique Montréal. License server, in-memory integrity checks, delta updates, security POC. Architecture and lessons learned, no product code.
 <sub>`Python` `FastAPI` `PostgreSQL` `C` `PySide6` `PyInstaller`</sub>
 
-**[Active Directory Attack Lab](https://github.com/adnaneserrai/CyberLab-2026)**: a 3-VM Active Directory lab, deployed with PowerShell, then attacked end to end.
+**[Active Directory Attack Lab](https://github.com/adnaneserrai/active-directory-attack-lab)**: a 3-VM Active Directory lab, deployed with PowerShell, then attacked end to end.
 Physical access → AS-REP Roasting → LSASS dump → Pass-the-Hash → DCSync.
 <sub>`Impacket` `NetExec` `Kali` `PowerShell`</sub>
 
