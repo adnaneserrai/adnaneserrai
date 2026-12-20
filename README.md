@@ -3,13 +3,13 @@
 <a href="https://www.linkedin.com/in/adnaneserrai"><img src="assets/badge-linkedin.svg" height="32" alt="LinkedIn"/></a>
 <a href="mailto:adnaneserrai@gmail.com"><img src="assets/badge-mail.svg" height="32" alt="Mail"/></a>
 <a href="https://adnaneserrai.github.io/"><img src="assets/badge-portfolio.svg" height="32" alt="Portfolio"/></a>
-<a href="https://codesignai.ca"><img src="assets/badge-codesign.svg" height="32" alt="codesignai.ca"/></a>
 
 <br/>
 
 Final-year CS student, working on offensive and defensive security.
-Last summer I built the licensing and anti-tampering layer of a commercial
-analog-design tool at CoDesign AI, a startup affiliated with Polytechnique Montréal ([write-up](https://github.com/adnaneserrai/codesignai-internship)). I'm still on it part-time, remotely.
+Last summer, during my Polytechnique Montréal internship, I built the licensing and
+anti-tampering layer of a commercial analog-design tool for a startup affiliated with
+Polytechnique Montréal ([write-up](https://github.com/adnaneserrai/codesignai-internship)). I'm still on it part-time, remotely.
 
 Looking for a **3-month security internship, April to July 2027**. Open to anywhere.
 
@@ -18,8 +18,8 @@ Portfolio: **[adnaneserrai.github.io](https://adnaneserrai.github.io/)**, a 3D c
 ### experience
 
 ```
-2026  CoDesign AI                                backend & security engineering
-      startup affiliated with Polytechnique Montréal
+2026  Polytechnique Montréal internship          backend & security engineering
+      at a startup affiliated with Polytechnique Montréal
       - anti-tampering module in C: detects in-memory patching
         (merkle-tree hashing + watchdog thread)
       - license server, FastAPI / PostgreSQL, ES256-signed JWTs
@@ -52,10 +52,10 @@ Portfolio: **[adnaneserrai.github.io](https://adnaneserrai.github.io/)**, a 3D c
 
 ### projects
 
-**[codesignai-internship](https://github.com/adnaneserrai/codesignai-internship)**: write-up of the internship at CoDesign AI, a Polytechnique Montréal-affiliated startup. License server, in-memory integrity checks, delta updates, security POC. Architecture and lessons learned, no product code.
+**[Polytechnique Montréal internship](https://github.com/adnaneserrai/codesignai-internship)**: write-up of my security internship at a startup affiliated with Polytechnique Montréal. License server, in-memory integrity checks, delta updates, security POC. Architecture and lessons learned, no product code.
 <sub>`Python` `FastAPI` `PostgreSQL` `C` `PySide6` `PyInstaller`</sub>
 
-**[CyberLab-2026](https://github.com/adnaneserrai/CyberLab-2026)**: a 3-VM Active Directory lab, deployed with PowerShell, then attacked end to end.
+**[Active Directory Attack Lab](https://github.com/adnaneserrai/active-directory-attack-lab)**: a 3-VM Active Directory lab, deployed with PowerShell, then attacked end to end.
 Physical access → AS-REP Roasting → LSASS dump → Pass-the-Hash → DCSync.
 <sub>`Impacket` `NetExec` `Kali` `PowerShell`</sub>
 
@@ -68,7 +68,7 @@ Physical access → AS-REP Roasting → LSASS dump → Pass-the-Hash → DCSync.
 **[dead-space-3-linear-mouse-fix](https://github.com/adnaneserrai/dead-space-3-linear-mouse-fix)**: ASI plugin hooking DirectInput to kill Dead Space 3's negative mouse acceleration, in both hip-fire and ADS.
 <sub>`C++` `DirectInput` `x64dbg`</sub>
 
-**[codesignai.ca](https://codesignai.ca)**: designed, built and deployed the startup's website. I still maintain it as a freelancer.
+**[Startup website](https://codesignai.ca)**: designed, built and deployed the startup's website. I still maintain it as a freelancer.
 
 **homelab**: self-hosting, networking and security. It keeps changing.
 
