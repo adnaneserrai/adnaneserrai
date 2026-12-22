@@ -13,7 +13,7 @@ Polytechnique Montréal ([write-up](https://github.com/adnaneserrai/codesignai-i
 
 Looking for a **3-month security internship, April to July 2027**. Open to anywhere.
 
-Portfolio: **[adnaneserrai.github.io](https://adnaneserrai.github.io/)**, a 3D city you can walk through.
+Portfolio: **[adnaneserrai.github.io](https://adnaneserrai.github.io/)**, with my experience, projects and CV.
 
 ### experience
 
