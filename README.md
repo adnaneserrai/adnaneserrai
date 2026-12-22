@@ -9,7 +9,7 @@
 Final-year CS student, working on offensive and defensive security.
 Last summer, during my Polytechnique Montréal internship, I built the licensing and
 anti-tampering layer of a commercial analog-design tool for a startup affiliated with
-Polytechnique Montréal ([write-up](https://github.com/adnaneserrai/codesignai-internship)). I'm still on it part-time, remotely.
+Polytechnique Montréal ([write-up](https://github.com/adnaneserrai/polytechnique-montreal-internship)). I'm still on it part-time, remotely.
 
 Looking for a **3-month security internship, April to July 2027**. Open to anywhere.
 
@@ -52,7 +52,7 @@ Portfolio: **[adnaneserrai.github.io](https://adnaneserrai.github.io/)**, with m
 
 ### projects
 
-**[Polytechnique Montréal internship](https://github.com/adnaneserrai/codesignai-internship)**: write-up of my security internship at a startup affiliated with Polytechnique Montréal. License server, in-memory integrity checks, delta updates, security POC. Architecture and lessons learned, no product code.
+**[Polytechnique Montréal internship](https://github.com/adnaneserrai/polytechnique-montreal-internship)**: write-up of my security internship at a startup affiliated with Polytechnique Montréal. License server, in-memory integrity checks, delta updates, security POC. Architecture and lessons learned, no product code.
 <sub>`Python` `FastAPI` `PostgreSQL` `C` `PySide6` `PyInstaller`</sub>
 
 **[Active Directory Attack Lab](https://github.com/adnaneserrai/active-directory-attack-lab)**: a 3-VM Active Directory lab, deployed with PowerShell, then attacked end to end.
@@ -64,6 +64,12 @@ Physical access → AS-REP Roasting → LSASS dump → Pass-the-Hash → DCSync.
 
 **[cooja-rpl-blackhole](https://github.com/adnaneserrai/cooja-rpl-blackhole)**: a forged-rank node that hijacks a 6LoWPAN mesh. About 60% packet loss measured.
 <sub>`C` `Contiki-NG` `Cooja` `Wireshark`</sub>
+
+**[ct-audit](https://github.com/adnaneserrai/ct-audit)**: a small dudect-style test bench in C that looks for timing leaks in crypto code (ML-KEM, ML-DSA, AES, modexp, MAC).
+<sub>`C` `statistics` `side channels`</sub>
+
+**[pihole-livebox-raspberry-pi](https://github.com/adnaneserrai/pihole-livebox-raspberry-pi)**: network-wide ad blocking with Pi-hole on a Raspberry Pi 3 behind an Orange Livebox. DNS, DHCP, blocklists, Unbound.
+<sub>`Linux` `Pi-hole` `DNS` `DHCP`</sub>
 
 **[dead-space-3-linear-mouse-fix](https://github.com/adnaneserrai/dead-space-3-linear-mouse-fix)**: ASI plugin hooking DirectInput to kill Dead Space 3's negative mouse acceleration, in both hip-fire and ADS.
 <sub>`C++` `DirectInput` `x64dbg`</sub>
@@ -77,6 +83,8 @@ Physical access → AS-REP Roasting → LSASS dump → Pass-the-Hash → DCSync.
 
 - [Logo-Interpreter-OCaml](https://github.com/adnaneserrai/Logo-Interpreter-OCaml): lexer, parser and interpreter for Logo (ocamllex / ocamlyacc)
 - [Tower-Defend-C](https://github.com/adnaneserrai/Tower-Defend-C): procedural tower defense in C and SDL2
+- [b24-cave-adventure](https://github.com/SangFuu/b24-cave-adventure): text adventure game in Java, team project for the object-oriented programming course
+- [board-game-assistant-ctrl-team](https://github.com/adnaneserrai/board-game-assistant-ctrl-team): score keeper for board and card games in C, team project for the software engineering course
 
 </details>
 
