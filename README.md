@@ -2,7 +2,7 @@
 
 <a href="https://www.linkedin.com/in/adnaneserrai"><img src="assets/badge-linkedin.svg" height="32" alt="LinkedIn"/></a>
 <a href="mailto:adnaneserrai@gmail.com"><img src="assets/badge-mail.svg" height="32" alt="Mail"/></a>
-<img src="assets/badge-discord.svg" height="32" alt="Discord: bele3"/>
+<img src="assets/badge-discord.svg" height="32" alt="Discord"/>
 <a href="https://adnaneserrai.github.io/"><img src="assets/badge-portfolio.svg" height="32" alt="Portfolio"/></a>
 
 <br/>
